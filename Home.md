@@ -6,8 +6,6 @@
 
 ----
 
-Welcome to the ampt-manager wiki!
-
 See **[[AMPT]]** for more information on the AMPT framework and the problems
 it solves.
 
