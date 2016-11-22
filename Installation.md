@@ -1,6 +1,4 @@
-## Installation
-
-### Requirements
+## Requirements
 
 ampt-manager currently requires Python 3 and has been tested on Python
 3.5.2. Support for Python 2.7 is planned for the future.
@@ -25,7 +23,7 @@ This can be done as follows:
 
     pip install --upgrade pip
 
-### Setup
+## Setup
 
 Install ampt-manager from PyPI:
 
@@ -39,7 +37,7 @@ Or, install from a Git checkout:
 
 This installs ampt-manager into the virtualenv. 
 
-### App instance setup
+## App instance setup
 
 **ampt-manager** is designed to be run as an instance from a self-contained
 configuration directory. The application may be run as an unprivileged user
@@ -223,8 +221,10 @@ allowing *cron(8)* and the application log files to alert the administrator. Thi
     10,40 * * * * $HOME/venv.d/ampt/bin/ampt-manager verify -p 30 ~/ampt/ampt_manager.conf
 
 
-[suricata]: https://suricata-ids.org/
-[snort]: https://www.snort.org/
-[ampt_generator]: https://github.com/nids-io/ampt-generator
-[ampt_monitor]: https://github.com/nids-io/ampt-monitor
+[suricata]: https://suricata-ids.org/  "Suricata free and open source, mature, fast and robust network threat detection engine"
+[snort]: https://www.snort.org/  "Snort open source intrusion prevention system"
+[flask]: http://flask.pocoo.org/  "Flask is a microframework for Python based on Werkzeug, Jinja 2 and good intentions"
+[peewee]: http://docs.peewee-orm.com/en/latest/  "Peewee is a simple and small ORM"
+[ampt_generator]: https://github.com/nids-io/ampt-generator  "Healthcheck packet generator for the AMPT passive network tools monitor"
+[ampt_monitor]: https://github.com/nids-io/ampt-monitor  "Sensor alert monitor core package for the AMPT passive network tools monitor"
 
