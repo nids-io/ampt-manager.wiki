@@ -1,3 +1,3 @@
-<img src="images/ampt_logo.png" width="350">
+[[images/ampt_logo_300.png]]
 
 Welcome to the ampt-manager wiki!
