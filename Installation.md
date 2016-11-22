@@ -17,7 +17,7 @@ the virtualenv, use the `deactivate` command.
 The preferred installation method is to use Pip. ampt-manager uses
 [Flask][flask], the [peewee][peewee] ORM, and a number of other libraries; all
 of these will be installed automatically. To avoid problems installing the
-Python `[cryptography][cryptography]` library, a current version of **pip**
+Python [cryptography][cryptography] library, a current version of **pip**
 should be installed within the virtualenv prior to installing ampt-manager.
 This can be done as follows:
 
