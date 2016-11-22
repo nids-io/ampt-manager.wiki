@@ -225,6 +225,7 @@ allowing *cron(8)* and the application log files to alert the administrator. Thi
 [snort]: https://www.snort.org/  "Snort open source intrusion prevention system"
 [flask]: http://flask.pocoo.org/  "Flask is a microframework for Python based on Werkzeug, Jinja 2 and good intentions"
 [peewee]: http://docs.peewee-orm.com/en/latest/  "Peewee is a simple and small ORM"
+[cryptography]: https://cryptography.io/en/latest/  "Python library which exposes cryptographic recipes and primitives"
 [ampt_generator]: https://github.com/nids-io/ampt-generator  "Healthcheck packet generator for the AMPT passive network tools monitor"
 [ampt_monitor]: https://github.com/nids-io/ampt-monitor  "Sensor alert monitor core package for the AMPT passive network tools monitor"
 
