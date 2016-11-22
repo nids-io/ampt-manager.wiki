@@ -1,7 +1,9 @@
 [[images/ampt_logo_300.png]]
 
 ----
+
 **Note**: AMPT is currently in alpha status and development is underway.
+
 ----
 
 Welcome to the ampt-manager wiki!
