@@ -37,5 +37,5 @@ Continue to [[Installation]] for information on setup.
 
 [ampt_generator]: https://github.com/nids-io/ampt-generator
 [ampt_monitor]: https://github.com/nids-io/ampt-monitor
-[alpha]: http://www.mememaker.net/static/images/memes/4455837.jpg  "This is alpha!"
+[alpha]: https://i.imgur.com/cSsdgkp.jpg  "This is alpha!"
 
