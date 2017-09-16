@@ -8,8 +8,8 @@ It is recommended to install ampt-manager into a Python virtual environment
 environment where desired, in this example we use `~/venv.d/ampt-manager`):
 
     mkdir -p ~/venv.d
-    pyvenv ~/venv.d/ampt-manager
-    source ~/venv.d/ampt-manager/bin/activate
+    python3 -m venv ~/venv.d/ampt-manager
+    . ~/venv.d/ampt-manager/bin/activate
 
 The remainder of setup is completed within the virtual environment. To exit
 the virtualenv, use the `deactivate` command.
