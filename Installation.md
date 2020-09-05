@@ -9,10 +9,6 @@ environment where desired, in this example we use `~/venv.d/ampt-manager`):
 
     mkdir -p ~/venv.d
     python3 -m venv ~/venv.d/ampt-manager
-    . ~/venv.d/ampt-manager/bin/activate
-
-The remainder of setup is completed within the virtual environment. To exit
-the virtualenv, use the `deactivate` command.
 
 The preferred installation method is to use Pip. ampt-manager uses
 [Flask][flask], the [peewee][peewee] ORM, and a number of other libraries; all
@@ -27,13 +23,13 @@ This can be done as follows:
 
 Install ampt-manager from PyPI:
 
-    pip install ampt-manager
+    ~/venv.d/ampt-manager/bin/pip install ampt-manager
 
 Or, install from a Git checkout:
 
     git clone https://github.com/nids-io/ampt-manager.git
     cd ampt-manager
-    pip install .
+    ~/venv.d/ampt-manager/bin/pip install .
 
 This installs ampt-manager into the virtualenv. 
 
@@ -92,16 +88,16 @@ After running the `init` command, the AMPT manager may be started using the
 
 ```
 $ ampt-manager run -l info ~/ampt/ampt_manager.conf
-2016-11-18 08:13:01,501: [INFO] Starting AMPT Manager
-2016-11-18 08:13:01,501: [INFO] Configuring server for TLS using PROTOCOL_TLSv1_2 and cipher set TLSv1 (OpenSSL 1.0.2j  26 Sep 2016)
-[2016-11-18 08:13:01 -0700] [20640] [INFO] Starting gunicorn 19.6.0
-[2016-11-18 08:13:01 -0700] [20640] [INFO] Listening at: https://127.0.0.1:8443 (20640)
-[2016-11-18 08:13:01 -0700] [20640] [INFO] Using worker: sync
-[2016-11-18 08:13:01 -0700] [20649] [INFO] Booting worker with pid: 20649
-[2016-11-18 08:13:01 -0700] [20650] [INFO] Booting worker with pid: 20650
-[2016-11-18 08:13:01 -0700] [20651] [INFO] Booting worker with pid: 20651
-[2016-11-18 08:13:01 -0700] [20652] [INFO] Booting worker with pid: 20652
-[2016-11-18 08:13:01 -0700] [20653] [INFO] Booting worker with pid: 20653
+2020-09-05 00:29:55,782 [INFO] runserver - starting AMPT Manager 0.4.3
+2020-09-05 00:29:55,782 [INFO] runserver - configuring server for TLS using PROTOCOL_TLS (OpenSSL 1.1.1g  21 Apr 2020)
+2020-09-05 00:29:55,789 [INFO] glogging - Starting gunicorn 20.0.4
+2020-09-05 00:29:55,789 [INFO] glogging - Listening at: https://127.0.0.1:8443 (12614)
+2020-09-05 00:29:55,789 [INFO] glogging - Using worker: sync
+2020-09-05 00:29:55,795 [INFO] glogging - Booting worker with pid: 12617
+2020-09-05 00:29:55,890 [INFO] glogging - Booting worker with pid: 12618
+2020-09-05 00:29:55,991 [INFO] glogging - Booting worker with pid: 12619
+2020-09-05 00:29:56,056 [INFO] glogging - Booting worker with pid: 12620
+2020-09-05 00:29:56,134 [INFO] glogging - Booting worker with pid: 12621
 ```
 
 The default logging level for ampt-manager is *warning*, so for more details a
@@ -122,7 +118,7 @@ To set up AMPT, configure the necessary components as follows:
    either install and start an ampt-generator on the same host as the manager
    and then enable it in the manager, or deploy ampt-generator on a remote host
    and add a new Probe Generator for that host in the manager.
-   a. On the deployed ampt-generator, run the command `ampt-rulegen`. Add
+   On the deployed ampt-generator, run the command `ampt-rulegen`. Add
    the IDS rule it outputs to the active ruleset of configured
    [Suricata][suricata] or [Snort][snort] NIDS sensors.
 1. Add at least one Monitored Segment. Adding a segment to monitor requires
