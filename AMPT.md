@@ -95,7 +95,7 @@ The components of the AMPT framework are as follows:
 
 #### AMPT Manager
 
-*ampt-manager*
+[ampt-manager][ampt_manager]
 
 The manager is the central component in AMPT that allows admins to define
 basic components like monitored network segments, available probe generators
@@ -106,7 +106,7 @@ deployment of AMPT should have one manager node.
 
 #### Probe Generator
 
-*ampt-generator*
+[ampt-generator][ampt_generator]
 
 The probe generator is a relatively dumb traffic generator, able to listen
 for probe dispatch requests from the AMPT manager and craft packets
@@ -131,13 +131,13 @@ design.
 
 #### Event Monitor
 
-*ampt-monitor*
+[ampt-monitor][ampt_monitor]
 
 The event monitor is the part of the AMPT system that monitors for sensor
 logs indicating that a probe packet from AMPT has been detected and notifies
 the AMPT manager when this occurs. AMPT monitors are modular in design, in
-order to support plugins that allow them to handle event logging from a
-number of commonly used network traffic monitors.
+order to support plugins that allow them to handle event logging from commonly
+used network traffic monitors.
 
 ### AMPT monitoring workflow
 
@@ -163,4 +163,6 @@ The intent is to provide an end to end verification of not only sensor operation
 [snort]: https://www.snort.org/  "Snort open source intrusion prevention system"
 [bro]: https://www.bro.org/  "The Bro Network Security Monitor"
 [moloch]: https://github.com/aol/moloch  "Moloch open source, large scale, full packet capturing, indexing, and database system"
-
+[ampt_manager]: https://github.com/nids-io/ampt-manager
+[ampt_generator]: https://github.com/nids-io/ampt-generator
+[ampt_monitor]: https://github.com/nids-io/ampt-monitor
