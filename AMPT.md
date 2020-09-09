@@ -14,6 +14,9 @@ Examples of systems that can benefit from this type of monitoring are:
 * [Suricata IDS][suricata]
 * [Snort IDS][snort]
 * [Bro IDS][bro]
+
+The tool should also be extensible into supporting similar packet capture systems, such as:
+
 * [Moloch][moloch]
 
 ## What problem does AMPT solve?
@@ -90,7 +93,7 @@ different components may be installed at various locations on the network.
 
 The components of the AMPT framework are as follows:
 
-#### The AMPT Manager
+#### AMPT Manager
 
 *ampt-manager*
 
@@ -101,7 +104,7 @@ generators, and receives and logs probe alert events from monitors. It
 alerts administrators when traffic monitoring visibility is impacted. A
 deployment of AMPT should have one manager node.
 
-#### The Probe Generator
+#### Probe Generator
 
 *ampt-generator*
 
@@ -126,7 +129,7 @@ external sources must generate probe packets to public network segments that
 are unreachable from internal networks due to segmentation or routing
 design.
 
-#### The Event Monitor
+#### Event Monitor
 
 *ampt-monitor*
 
@@ -143,7 +146,7 @@ The following steps outline the process supported by AMPT components:
 1. On a scheduled basis, the AMPT manager determines active Monitored
    Segments, dispatches probe requests to the AMPT generator, and logs probe
    dispatch.
-1. The AMPT generator(s) crafts probe packets and sends them to specified
+1. AMPT generator(s) crafts probe packets and sends them to specified
    destinations.
 1. Functional NIDS sensors with visibility to the monitored segment alert on
    probe packets triggering the healthcheck rule.
@@ -152,6 +155,8 @@ The following steps outline the process supported by AMPT components:
 1. On a scheduled basis, the AMPT manager verifies events received for active
    monitored segments and alerts when events are not received within the
    configured time period.
+
+The intent is to provide an end to end verification of not only sensor operation, but also the healthy acquisition of traffic, and overall ability to estimate capture quality degradation (packet drops, capture loss, etc.).
 
 
 [suricata]: https://suricata-ids.org/  "Suricata free and open source, mature, fast and robust network threat detection engine"
